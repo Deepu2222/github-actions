@@ -27,7 +27,7 @@ jobs :
        with :
          python-version : ${{matrix.python-version}}
 
-     - name : check env and secret
+     - name : Check env and secret
        env :
          STEP_NOTE : testing-matrix
          MY_SECRET : ${{secrets.SAMPLE_API_KEY}}
