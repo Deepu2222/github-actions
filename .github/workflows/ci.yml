@@ -1,29 +1,29 @@
 
-name : ci test
+# name : ci test
 
-on :
-  workflow_dispatch :
-    branches : ["main"]
-  workflow_dispatch :
-    branches : ["main"]
+# on :
+#   workflow_dispatch :
+#     branches : ["main"]
+#   workflow_dispatch :
+#     branches : ["main"]
 
-jobs :
-  run-tests :
-    runs-on : ubuntu-latest
+# jobs :
+#   run-tests :
+#     runs-on : ubuntu-latest
 
-    steps :
-      - name : Checkout repository
-        uses : actions/checkout@v4
+#     steps :
+#       - name : Checkout repository
+#         uses : actions/checkout@v4
 
-      - name : Set up python
-        uses : actions/setup-python@v5
-        with :
-          python-version : '3.11'
+#       - name : Set up python
+#         uses : actions/setup-python@v5
+#         with :
+#           python-version : '3.11'
 
-      - name : Install pytest
-        run : pip install pytest
+#       - name : Install pytest
+#         run : pip install pytest
 
-      - name : Run tests
-        run : pytest
+#       - name : Run tests
+#         run : pytest
 
         

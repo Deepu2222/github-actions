@@ -32,10 +32,9 @@ jobs :
          STEP_NOTE : testing-matrix
          MY_SECRET : ${{secrets.SAMPLE_API_KEY}}
 
-         run : |
-           echo " ENV : $APP_ENV | Note : $STEP_NOTE "
-           echo " secret length check : ${#MY_SECRET} "
-     
+       run : |
+          echo " ENV : $APP_ENV | Note : $STEP_NOTE "
+          echo " secret length check : ${#MY_SECRET} "
 
      - name : install pytest
        run : pip install pytest
